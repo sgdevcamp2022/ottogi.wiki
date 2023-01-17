@@ -1,32 +1,48 @@
-<h1> TIL </h1>
-  <h3><a href="https://github.com/smg-Ottogi/Ottogi-Work/wiki/template">Template 📑</h3>
-  <details>
-    <summary>
-      1월 2주차 ☃
-    </summary>
-      <ul>
-            <li><a href="https://github.com/smg-Ottogi/Ottogi-Work/wiki/TIL---1월-9일">1월 9일 ✈</li> 
-            <li><a href="https://github.com/smg-Ottogi/Ottogi-Work/wiki/TIL---1월-10일">1월 10일</li>
-            <li><a href="https://github.com/smg-Ottogi/Ottogi-Work/wiki/TIL---1월-11일">1월 11일</li>
-            <li><a href="https://github.com/smg-Ottogi/Ottogi-Work/wiki/TIL---1월-12일">1월 12일</li>
-            <li><a href="https://github.com/smg-Ottogi/Ottogi-Work/wiki/TIL---1월-13일">1월 13일</li>
-            <li><a href="https://github.com/smg-Ottogi/Ottogi-Work/wiki/TIL---1월-2주차-피드백">FeedBack</li>
-      <ul>
-  </details>
-
-  <details>
-    <summary>
-      1월 3주차 🐇
-    </summary>
-      <ul>
-            <li><a href="https://github.com/smg-Ottogi/Ottogi-Work/wiki/TIL---1월-16일">1월 16일 </li> 
-            <li><a href="https://github.com/smg-Ottogi/Ottogi-Work/wiki/TIL---1월-17일">1월 17일</li>
-            <li><a href="https://github.com/smg-Ottogi/Ottogi-Work/wiki/TIL---1월-18일">1월 18일</li>
-            <li><a href="https://github.com/smg-Ottogi/Ottogi-Work/wiki/TIL---1월-19일">1월 19일</li>
-            <li><a href="https://github.com/smg-Ottogi/Ottogi-Work/wiki/TIL---1월-20일">1월 20일</li>
-            <li><a href="https://github.com/smg-Ottogi/Ottogi-Work/wiki/TIL---1월-3주차-피드백">FeedBack</li>
-      <ul>
-  </details>
+```
+해당 주차의 TIL에 대해서 칭찬, 조언등 자유롭게 피드백 해주세요! 👏👏
+-> 자신을 제외한 팀원 파트에 작성!
+```
 
 
-<h1> Study </h1>
+
+# 1월 2주차 피드백
+
+
+### 김수찬 🤟
+- 이슈관련 문서를 정리한다면 되돌아보기에도, 팀원과 공유하기에도 좋을 거 같아요! 화상기능 화이팅!
+- facts와 feeling의 경계가 조금 모호한 경우가 몇 개 있는거 같아요~ 그것만 확실하게 나누면 더 좋을거 같아요. 
+- 저도 부족한 부분이지만 자료들도 같이 첨부하면 좋을 것 같습니다!
+- 컨디션은 괜찮으신가요🥲 힘들어 보이셔서 걱정되네요. 오류가 발생해도 포기하지 않고 노력하시는 것 같아 멋지십니다
+
+<br><br>
+
+### 김현우 😀
+- 시험 치시느라 고생하셨습니다! 새로운 프론트 개념 집중해서 공부하시는게 인상적이었습니다 
+- 시험 기간인 와중에도 열심히... 멋지십니다. 특히 참고 자료들이 있어서 같이 보기 좋았습니다.
+- 시험 기간이 겹치는 데에도 빠짐없이 열심히 하시는 모습 너무 멋있으십니다. TIL을 꾸밈없이 잘 작성하셔서 와닿았고 글이 술술 읽혔어요🙂 피그잼 이미지를 첨부하신 점도 아주 좋았어요!
+- 했던것들을 시각화해서 보여주는게 정말 인상깊었씁니다.
+
+<br><br>
+
+### 박규현 🤑
+- velog에 작성하시는거 대단해요 ! wiki에도 조금?! 더 상세히 적어주시면 어떤 거 공부하셨는지 보기 편할 거 같아요! 👨‍💻
+- 내용도 좋은거 같고, slack에서 올리실 때 velog 올린거 봤는데 공부량이 👍입니다. 
+- 블로그에 방문해보니 학습량이 엄청나시네요..🙉 ’알아야 할 것이 많아서 즐겁다’는 마인드! 저도 슥- 배우고 갑니다
+- 블로그 처럼 따로 작성하는 것이 뭔가 효율적이고 정보가 많이 남아 보기 좋네요
+
+<br><br>
+
+### 백종인 🐭
+- 제일 구체적으로 잘 적으시는 거 같아서, 참고 중입니다 ^^
+- 보면서 저도 이제 TIL에도 구체적으로 적고 자료들도 첨부해야겠다고 느꼈습니다!
+- 항상 느끼는 거지만, 문서를 정리하는 능력이 정말 뛰어나신 것 같아요! 디테일하고 깔끔하게 작성하셔서 참고하며 배우고 있습니다😇
+- 문서 깔끔하게 정리하는 것 정말 대단한것 같습니다! 다음주는 저도 구체적으로 작성하겠습니다
+
+<br><br>
+
+### 허다은 🐣
+- 어떤 부분 고민하시고 공부하신지 참고자료 같은 게 잘 정리된 거 같아요! 화이팅입니다 💪
+- 참고자료 링크 정리나 작업했던 거 사진올리는 거 좋은 거 같아요. figjam으로 하는 아이디어 👍입니다.
+- 단순 글뿐만 아니라 배웠던 부분에 대한 자료들도 같이 남겨주셔서 좋았습니다!
+-  팀장님처럼 시각화 해서 보여주는게 정말 보기 좋습니다. 참고자료들 링크로 올려봐야겠네요...
+<br><br>
