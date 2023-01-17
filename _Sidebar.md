@@ -1,16 +1,16 @@
 <h1> TIL </h1>
-  <h3><a href="https://github.com/smg-Ottogi/Ottogi-Work/wiki/template">Template 📑</h3>
+  <h3><a href="https://github.com/sgdevcamp2022/ottogi/wiki/template">Template 📑</h3>
   <details>
     <summary>
       1월 2주차 ☃
     </summary>
       <ul>
-            <li><a href="https://github.com/smg-Ottogi/Ottogi-Work/wiki/TIL---1월-9일">1월 9일 ✈</li> 
-            <li><a href="https://github.com/smg-Ottogi/Ottogi-Work/wiki/TIL---1월-10일">1월 10일</li>
-            <li><a href="https://github.com/smg-Ottogi/Ottogi-Work/wiki/TIL---1월-11일">1월 11일</li>
-            <li><a href="https://github.com/smg-Ottogi/Ottogi-Work/wiki/TIL---1월-12일">1월 12일</li>
-            <li><a href="https://github.com/smg-Ottogi/Ottogi-Work/wiki/TIL---1월-13일">1월 13일</li>
-            <li><a href="https://github.com/smg-Ottogi/Ottogi-Work/wiki/TIL---1월-2주차-피드백">FeedBack</li>
+            <li><a href="https://github.com/sgdevcamp2022/ottogi/wiki/TIL---1월-9일">1월 9일 ✈</li> 
+            <li><a href="https://github.com/sgdevcamp2022/ottogi/wiki/TIL---1월-10일">1월 10일</li>
+            <li><a href="https://github.com/sgdevcamp2022/ottogi/wiki/TIL---1월-11일">1월 11일</li>
+            <li><a href="https://github.com/sgdevcamp2022/ottogi/wiki/TIL---1월-12일">1월 12일</li>
+            <li><a href="https://github.com/sgdevcamp2022/ottogi/wiki/TIL---1월-13일">1월 13일</li>
+            <li><a href="https://github.com/sgdevcamp2022/ottogi/wiki/TIL---1월-2주차-피드백">FeedBack</li>
       <ul>
   </details>
 
@@ -19,12 +19,12 @@
       1월 3주차 🐇
     </summary>
       <ul>
-            <li><a href="https://github.com/smg-Ottogi/Ottogi-Work/wiki/TIL---1월-16일">1월 16일 </li> 
-            <li><a href="https://github.com/smg-Ottogi/Ottogi-Work/wiki/TIL---1월-17일">1월 17일</li>
-            <li><a href="https://github.com/smg-Ottogi/Ottogi-Work/wiki/TIL---1월-18일">1월 18일</li>
-            <li><a href="https://github.com/smg-Ottogi/Ottogi-Work/wiki/TIL---1월-19일">1월 19일</li>
-            <li><a href="https://github.com/smg-Ottogi/Ottogi-Work/wiki/TIL---1월-20일">1월 20일</li>
-            <li><a href="https://github.com/smg-Ottogi/Ottogi-Work/wiki/TIL---1월-3주차-피드백">FeedBack</li>
+            <li><a href="https://github.com/sgdevcamp2022/ottogi/wiki/TIL---1월-16일">1월 16일 </li> 
+            <li><a href="https://github.com/sgdevcamp2022/ottogi/wiki/TIL---1월-17일">1월 17일</li>
+            <li><a href="https://github.com/sgdevcamp2022/ottogi/wiki/TIL---1월-18일">1월 18일</li>
+            <li><a href="https://github.com/sgdevcamp2022/ottogi/wiki/TIL---1월-19일">1월 19일</li>
+            <li><a href="https://github.com/sgdevcamp2022/ottogi/wiki/TIL---1월-20일">1월 20일</li>
+            <li><a href="https://github.com/sgdevcamp2022/ottogi/wiki/TIL---1월-3주차-피드백">FeedBack</li>
       <ul>
   </details>
 
