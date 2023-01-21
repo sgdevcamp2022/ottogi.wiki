@@ -28,5 +28,19 @@
       <ul>
   </details>
 
+  <details>
+    <summary>
+      1월 4주차 👨‍💻
+    </summary>
+      <ul>
+            <li><a href="https://github.com/sgdevcamp2022/ottogi/wiki/TIL---1월-23일">1월 23일 </li> 
+            <li><a href="https://github.com/sgdevcamp2022/ottogi/wiki/TIL---1월-24일">1월 24일</li>
+            <li><a href="https://github.com/sgdevcamp2022/ottogi/wiki/TIL---1월-25일">1월 25일</li>
+            <li><a href="https://github.com/sgdevcamp2022/ottogi/wiki/TIL---1월-26일">1월 26일</li>
+            <li><a href="https://github.com/sgdevcamp2022/ottogi/wiki/TIL---1월-27일">1월 27일</li>
+            <li><a href="https://github.com/sgdevcamp2022/ottogi/wiki/TIL---1월-4주차-피드백">FeedBack</li>
+      <ul>
+  </details>
+
 
 <h1> Study </h1>
