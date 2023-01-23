@@ -14,20 +14,20 @@
 <br><br>
 
 ### 김현우 😀
-- something .. 
+- Findings 에서 많은 것을 한다는게 느껴졌습니다... 그리고, Feature에 글은 저희 더 열심히 작성합시다..!
 
 <br><br>
 
 ### 박규현 🤑
-- something .. 
+- 몸조리 잘하세요..!
 
 <br><br>
 
 ### 백종인 🐭
-- something .. 
+- Findings에 공부를 했던 자료들을 남겨놔 따라가기 편합니다
 
 <br><br>
 
 ### 허다은 🐣
-- something .. 
+- Findings 와 Feature가 상세하게 적혀있어서 진행 하는 것을 상세히 알 수 있었습니다.
 <br><br>
