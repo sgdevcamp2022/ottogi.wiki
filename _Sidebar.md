@@ -42,5 +42,19 @@
       <ul>
   </details>
 
+  <details>
+    <summary>
+      2월 1주차 🍒
+    </summary>
+      <ul>
+            <li><a href="https://github.com/sgdevcamp2022/ottogi/wiki/TIL---1월-30일">1월 30일 </li> 
+            <li><a href="https://github.com/sgdevcamp2022/ottogi/wiki/TIL---1월-31일">1월 31일</li>
+            <li><a href="https://github.com/sgdevcamp2022/ottogi/wiki/TIL---2월-1일">2월 1일</li>
+            <li><a href="https://github.com/sgdevcamp2022/ottogi/wiki/TIL---2월-2일">2월 2일</li>
+            <li><a href="https://github.com/sgdevcamp2022/ottogi/wiki/TIL---2월-3일">2월 3일</li>
+            <li><a href="https://github.com/sgdevcamp2022/ottogi/wiki/TIL---2월-1주차-피드백">FeedBack</li>
+      <ul>
+  </details>
+
 
 <h1> Study </h1>
