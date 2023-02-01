@@ -6,7 +6,7 @@
 - **프로젝트 마무리 3주전**
 
 ### Feeling
-- 잘 진행 했다면, 지금 완성도는 대충![](https://us-central1-progress-markdown.cloudfunctions.net/progress/73)정도..? <br>프론트 팀과 다시 한번 논의 해 볼 필요는 있어 보인다
+- 잘 진행 했다면, <br>지금 완성도는 대충![](https://us-central1-progress-markdown.cloudfunctions.net/progress/73)정도..? <br>프론트 팀과 다시 한번 논의 해 볼 필요는 있어 보인다
 ### Finding
 - transport 및 producer, consumer는 연속적으로 생성할 수 없다. 이에 따른 Case 분류를 하거나, 정확한 순서로 일이 진행될 수 있도록 제어를 해줘야함
 - 그렇게 되면 화면 공유를 할 때 생성하는 창의 문제는 add track이 아닌 tag생성으로 해결을 할 수 있을 것으로 보인다
