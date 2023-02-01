@@ -42,7 +42,7 @@
 # 백종인 🐭
 
 ### Facts
-- somthing..
+- 드디어 Github에 작업했던 친구들 branch 만들어서 push 함 
 ### Feeling
 - somthing..
 ### Finding
