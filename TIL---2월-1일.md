@@ -46,7 +46,8 @@
 ### Feeling
 - somthing..
 ### Finding
-- somthing..
+- 특정 branch만 clone 하는 방법
+  - `git clone -b <branch명> <remote_repo 주소>`
 ### Future (Optional)
 
 
