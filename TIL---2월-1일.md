@@ -43,13 +43,21 @@
 
 ### Facts
 - 드디어 Github에 작업했던 친구들 branch 만들어서 push 함 
+- JPA 연관관계 마저 공부
+- JPQL 공부
+- 친구 목록 조회 기능 추가
 ### Feeling
-- somthing..
+- 요새 하나씩 알아가는 재미가 있다. 
+  - 단 알아가고, 이제 프로젝트에 적용하는데까지 시간이 꽤나 걸린다, 절대적인 시간을 더 투자할 필요가 있다고 느껴진다.
+- 채팅서버를 좀 손댈렸는데, 친구 관련 시스템과 프로필 변경 쪽을 빨리 구현하고 넘어가야할 거 같다.
 ### Finding
 - 특정 branch만 clone 하는 방법
   - `git clone -b <branch명> <remote_repo 주소>`
+- 연관관계는 가능하면 단방향으로만 설정, 그리고 개발중에 필요하면 양방향으로 설정하자.
+- EntityManger의 createrQuery 메소드로 JPQL 쿼리문을 날릴수 있다.
+- @Query 어노테이션을 사용해서 interface repository에서도 원하는 쿼리문을 사용할 수 있다.
 ### Future (Optional)
-
+- 친구 승인 및 거절, 프로필 변경 기능 구현
 
 <br>
 <br>
