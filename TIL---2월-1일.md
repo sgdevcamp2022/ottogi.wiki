@@ -54,8 +54,9 @@
 - 특정 branch만 clone 하는 방법
   - `git clone -b <branch명> <remote_repo 주소>`
 - 연관관계는 가능하면 단방향으로만 설정, 그리고 개발중에 필요하면 양방향으로 설정하자.
-- EntityManger의 createrQuery 메소드로 JPQL 쿼리문을 날릴수 있다.
-- @Query 어노테이션을 사용해서 interface repository에서도 원하는 쿼리문을 사용할 수 있다.
+- JPQL 공부 : https://devcamp.notion.site/JPQL-bde65ca54e094e7c9b1e100f9c2b7c6e
+  - EntityManger의 createrQuery 메소드로 JPQL 쿼리문을 날릴수 있다.
+  - @Query 어노테이션을 사용해서 interface repository에서도 원하는 쿼리문을 사용할 수 있다.
 ### Future (Optional)
 - 친구 승인 및 거절, 프로필 변경 기능 구현
 
