@@ -1,13 +1,20 @@
 # 김수찬 🤟
 
 ### Facts
-- somthing..
-### Feeling
-- somthing..
-### Finding
-- somthing..
-### Future (Optional)
+- 현제 기능은 audio제공, video제공 refresh제공,및 이러한 기능들을 다른 consumer에게 전송을 해 줄 수 있다.
+- 피드백 받기 1주 전
+- **프로젝트 마무리 3주전**
 
+### Feeling
+- 잘 진행 했다면... 지금 완성도는 대충![](https://us-central1-progress-markdown.cloudfunctions.net/progress/73)정도..?
+### Finding
+- transport 및 producer, consumer는 연속적으로 생성할 수 없다. 이에 따른 Case 분류를 하거나, 정확한 순서로 일이 진행될 수 있도록 제어를 해줘야함
+- 그렇게 되면 화면 공유를 할 때 생성하는 창의 문제는 add track이 아닌 tag생성으로 해결을 할 수 있을 것으로 보인다
+### Future (Optional)
+- 화면공유 추가
+- 카메라 off버튼 추가
+- 상태창 관련 옵션 추가(mute, 연결상태)
+- 프론트 팀과 서버에 관련하여 논의
 
 <br>
 <br>
