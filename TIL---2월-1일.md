@@ -46,13 +46,13 @@ https://developer.mozilla.org/ko/docs/Web/CSS
 # 박규현 🤑
 
 ### Facts
-- somthing..
+- 커뮤니티 db 접근하여 값을 출력하는 부분 질문해서 답변 받음, promise에 관한 공부
 ### Feeling
-- somthing..
+- 동기 비동기는 어렵다..
 ### Finding
-- somthing..
+- 
 ### Future (Optional)
-
+- 내일은 기본적인 것은 완성 시키는 것이 목표
 <br>
 <br>
 
