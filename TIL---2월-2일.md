@@ -73,13 +73,79 @@
 <br>
 <br>
 
-# 허다은 🐣
+# 허다은 🐣
 
 ### Facts
-- somthing..
+
+- 변경된 테마 반영하여 작성한 컴포넌트 리팩토링
+- DefaultInput 사용하여 molecules의 인풋 컴포넌트 리팩토링
+- 프로젝트 UI 구현
+- 22:00 ~ 02:00 온라인 코어 스터디
+
 ### Feeling
-- somthing..
+
+- typescript와 storybook을 사용해보니 테스팅도 되고 미리 버그도 방지할 수 있어서 확실히 사용하기 전보다 훨씬 좋다. 대신 컴포넌트 하나를 만들 때마다 작성해야 할 코드가 많다보니까 UI를 구현하는데 생각보다 시간이 꽤 걸리는 것 같다.
+- 마음이 급해서 어느새 구현에만 신경쓰며 만들고 있는 나 자신을 발견.. 컴포넌트를 하나 만들 때 atomic적으로 좀 더 구체적으로 생각을 하고 만들어야겠다.
+- 직관성 좋게 컴포넌트를 네이밍하는 것이 너무 어렵다. 좀 찾아보고 공부하자.
+- 빨리 UI 구현 끝내고 백엔드와 연결도 하고 싶다!
+
 ### Finding
-- somthing..
-### Future (Optional)
+
+**structuredClone()**
+
+- [https://developer.mozilla.org/en-US/docs/Web/API/structuredClone](https://developer.mozilla.org/en-US/docs/Web/API/structuredClone)
+- 자바스크립트에 깊은 복사를 할 수 있는 내장 함수가 생겼다!
+- structured clone 알고리즘을 사용해서 깊은 복사를 해준다.
+- `원본 value`를 깊은 복사를 한 값을 반환한다.
+
+```jsx
+structuredClone(value)
+structuredClone(value, option);
+```
+
+- `value:` : 클론할 객체. 모든 타입이 다 가능함.
+- `option`(optional) : `transfer` 속성을 갖는다. `transfer`은 `value`의 모든 값을 복사하지 않고, 일부 원하는 값들만 복사하도록 한다 (예제를 보니 주로 버퍼에서 사용되는 듯 함)
+
+예로 들면,
+
+```jsx
+const transferred = structuredClone(
+  { x: { y: { z: arrayBuffer1, w: arrayBuffer2 } } },
+  { transfer: [arrayBuffer1] }
+);
+```
+
+이렇게 작성을 하면, `transferred`에는 `arayBuffer` 값은 전달되지만, `arrayBuffer2` 값은 전달되지 않는다.
+
+**structuredClone()**
+
+- [mozilla 링크](https://developer.mozilla.org/en-US/docs/Web/API/structuredClone)
+- 자바스크립트에 깊은 복사를 할 수 있는 내장 함수가 생겼다!
+- ECMAScript에도 도입되어 반영까지 되었다.
+- 이제 lodash를 쓸 이유가 없다!
+- structured clone 알고리즘을 사용해서 깊은 복사를 해준다.
+- `원본 value`를 깊은 복사를 한 값을 반환한다.
+
+```jsx
+structuredClone(value)
+structuredClone(value, option);
+```
+
+- `value:` : 클론할 객체. 모든 타입이 다 가능함.
+- `option`(optional) : `transfer` 속성을 갖는다. `transfer`은 `value`의 모든 값을 복사하지 않고, 일부 원하는 값들만 복사하도록 한다 (예제를 보니 주로 버퍼에서 사용되는 듯 함)
+
+예로 들면,
+
+```jsx
+const transferred = structuredClone(
+  { x: { y: { z: arrayBuffer1, w: arrayBuffer2 } } },
+  { transfer: [arrayBuffer1] }
+);
+```
+
+이렇게 작성을 하면, `transferred`에는 `arayBuffer` 값은 전달되지만, `arrayBuffer2` 값은 전달되지 않는다.
+
+### Future
+
+- 프로젝트 UI 구현 마저 계속 하기(이번주에 꼭 끝내고 말테다)
 
