@@ -38,12 +38,13 @@
 # 박규현 🤑
 
 ### Facts
-- somthing..
+- select 문 데이터 전송 부분 해결 완료(promise 사용)
 ### Feeling
-- somthing..
+- 동기 비동기 어렵다...
 ### Finding
-- somthing..
+- 
 ### Future (Optional)
+- 로직 분리하는 것 완료하기
 
 <br>
 <br>
