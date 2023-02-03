@@ -90,33 +90,6 @@
 - 빨리 UI 구현 끝내고 백엔드와 연결도 하고 싶다!
 
 ### Finding
-
-**structuredClone()**
-
-- [https://developer.mozilla.org/en-US/docs/Web/API/structuredClone](https://developer.mozilla.org/en-US/docs/Web/API/structuredClone)
-- 자바스크립트에 깊은 복사를 할 수 있는 내장 함수가 생겼다!
-- structured clone 알고리즘을 사용해서 깊은 복사를 해준다.
-- `원본 value`를 깊은 복사를 한 값을 반환한다.
-
-```jsx
-structuredClone(value)
-structuredClone(value, option);
-```
-
-- `value:` : 클론할 객체. 모든 타입이 다 가능함.
-- `option`(optional) : `transfer` 속성을 갖는다. `transfer`은 `value`의 모든 값을 복사하지 않고, 일부 원하는 값들만 복사하도록 한다 (예제를 보니 주로 버퍼에서 사용되는 듯 함)
-
-예로 들면,
-
-```jsx
-const transferred = structuredClone(
-  { x: { y: { z: arrayBuffer1, w: arrayBuffer2 } } },
-  { transfer: [arrayBuffer1] }
-);
-```
-
-이렇게 작성을 하면, `transferred`에는 `arayBuffer` 값은 전달되지만, `arrayBuffer2` 값은 전달되지 않는다.
-
 **structuredClone()**
 
 - [mozilla 링크](https://developer.mozilla.org/en-US/docs/Web/API/structuredClone)
