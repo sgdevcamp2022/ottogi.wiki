@@ -83,12 +83,20 @@ stop - mediasource 제공 자체를 중지-> 이렇게 되면 ready state 가 en
 - 메인페이지 UI 구현하기
     - 라우팅 구현
     - 메인 페이지 전체 UI 조립 중
+
+
 🍒 로그인/회원가입 페이지
+
+
+https://user-images.githubusercontent.com/60952506/216745598-0af40b91-2528-4bbc-8427-6372ea038436.mov
 
 
 
 
 🍒 메인 페이지
+
+https://user-images.githubusercontent.com/60952506/216745602-eb5c782e-d895-4912-b1af-a3b9ed279ee5.mov
+
 
 ### Feeling
 
