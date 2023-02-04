@@ -65,12 +65,14 @@ https://pstudio411.tistory.com/entry/NodeExpress-MVC-%EB%94%94%EC%9E%90%EC%9D%B8
 # 백종인 🐭
 
 ### Facts
-- somthing..
+- 채팅방 개념에 대해서 복습!
 ### Feeling
-- somthing..
+- 답이 없어보였는데.. 조금씩 그래도 앞으로 전진하는 거 같다.
+- 오늘 많이 못했다.. 내일은 조금 더 시간 할애하기!!
 ### Finding
-- somthing..
+- https://devcamp.notion.site/Web-Socket-In-Java-e5d74aac0ac84971a9d0ba4b39fc5b53
 ### Future (Optional)
+- 다은님과 FE + BE 합쳐보기
 
 
 <br>
