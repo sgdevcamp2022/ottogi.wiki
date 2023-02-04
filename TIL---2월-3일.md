@@ -98,8 +98,9 @@ https://user-images.githubusercontent.com/60952506/216745602-eb5c782e-d895-4912-
 
 
 <img width="1347" alt="스크린샷 2023-02-04 오후 12 09 04" src="https://user-images.githubusercontent.com/60952506/216745676-453f6afa-e751-43f5-84a1-9fe3d226ee9e.png">
+<img width="1347" alt="스크린샷 2023-02-04 오후 12 16 13" src="https://user-images.githubusercontent.com/60952506/216745775-63db36ba-6b19-44ff-aecc-d683b35f32cd.png">
 
-<img width="1347" alt="스크린샷 2023-02-04 오후 12 05 37" src="https://user-images.githubusercontent.com/60952506/216745656-744eda4c-0251-4b48-b3fd-6f33eccd6ad6.png">
+
 <img width="1347" alt="스크린샷 2023-02-04 오후 12 05 37" src="https://user-images.githubusercontent.com/60952506/216745693-836762d6-7114-456f-af79-a67feb14891d.png">
 
 
