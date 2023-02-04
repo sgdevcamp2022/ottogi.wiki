@@ -1,11 +1,16 @@
 # 김수찬 🤟
 
 ### Facts
-- somthing..
+- 에러 수정중 카메라는 꺼지는데, id가 전송이 안되는 문제가 생김
+- 카메라를 껏다켰다를 반복하다 끈 상태에서 제공자가 종료버튼을 누르면 consumer 단에서 종료가 정상적으로 되지 않음
 ### Feeling
-- somthing..
+- 에러가 계속 난다... 눈물이 흐름
 ### Finding
-- somthing..
+- webrtc에서 media를 종료 하는 방식이 remove 와 stop이 있다. 이 두가지 방식에 대한 차이를 조금 알아둬야 할 필요가 있을 것 같다
+removeTrack - 특정 source의 정보 제공을 중지를 하면서 producer device의 정보 전송이 멈추게됨 -- TIL에 올렸던 producer 정보가 전송이 안되어 consume이 stop이 정상적으로 안되는 문제가 발생함
+
+stop - mediasource 제공 자체를 중지-> 이렇게 되면 ready state 가 ended로 변경하면서 local에서 상태가 변경이 안됨.
+  - 저번주에 종료를 했다가 다시 켜지지 않던 에러가 발생하는 계기
 ### Future (Optional)
 
 
