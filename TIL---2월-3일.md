@@ -74,13 +74,104 @@ stop - mediasource 제공 자체를 중지-> 이렇게 되면 ready state 가 en
 <br>
 <br>
 
-# 허다은 🐣
+# 허다은 🐣
 
 ### Facts
-- somthing..
-### Feeling
-- somthing..
-### Finding
-- somthing..
-### Future (Optional)
 
+- 로그인/회원가입 페이지 리팩토링
+    - 이메일 코드 인증 모달 만들기
+- 메인페이지 UI 구현하기
+    - 라우팅 구현
+    - 메인 페이지 전체 UI 조립 중
+🍒 로그인/회원가입 페이지
+
+
+
+
+🍒 메인 페이지
+
+### Feeling
+
+- UI 구현이 뭔가 끝이 보이는 것 같으면서도 멀어보인다. 디스코드는 겹치는 디자인 요소가 많아서 이제 금방 만들 수 있을 것 같기도 한데, 세부적으로 기능이 많아서 또 많이 남은 것 같기도 하고.. 어쨌든 주말에 시간 갈아 넣어서 완성하는게 목표다.
+
+### Finding
+
+조건에 따라 컴포넌트 렌더링하기
+
+1. switch-case문
+
+```jsx
+function MyComponent({ value }) {
+	function getComponent() {
+		switch(value) {
+			case "a":
+				return <ComponentA />;
+			case 'b':
+				return <ComponentB />;
+		}
+	}
+	return (
+		<div>{getComponent()}</div>;
+	)
+}
+```
+
+2. lookup table
+
+```jsx
+const lookup = {
+	a: ComponentA,
+	b: ComponentB
+}
+
+function MyComponent({ value }) {
+	const Component = lookup[value];
+	return (
+		<div><Component /></div>;
+	)
+}
+```
+
+props도 넘겨줄 수 있다.
+
+```jsx
+const lookup = {
+	a: ComponentA,
+	b: ComponentB
+}
+
+function MyComponent({ value }) {
+	const Component = lookup[value];
+	return (
+		<div>
+			<Component 
+				propA="more"
+				propB="stuff"
+			/>
+		</div>;
+	)
+}
+```
+
+3. 조건문(if) 사용하기
+
+```jsx
+function MyComponent({ value }) {
+	let Component = ComponentA;
+	if(value === 'b') {
+		Component = ComponentB;
+	}
+	return (
+		<div>
+			<Component 
+				propA="more"
+				propB="stuff"
+			/>
+		</div>;
+	)
+}
+```
+
+### Future
+
+- UI 구현 완성하기 으악
