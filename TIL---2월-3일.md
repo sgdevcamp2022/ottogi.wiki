@@ -50,11 +50,13 @@ stop - mediasource 제공 자체를 중지-> 이렇게 되면 ready state 가 en
 # 박규현 🤑
 
 ### Facts
-- somthing..
+- MVC 패턴에 대해서 공부
+https://pstudio411.tistory.com/entry/NodeExpress-MVC-%EB%94%94%EC%9E%90%EC%9D%B8-%ED%8C%A8%ED%84%B4-A
+https://pstudio411.tistory.com/entry/NodeExpress-MVC-%EB%94%94%EC%9E%90%EC%9D%B8-%ED%8C%A8%ED%84%B4-B
 ### Feeling
 - somthing..
 ### Finding
-- somthing..
+- A와 B 중에서 무엇을 선택할 것인지 고민중....
 ### Future (Optional)
 
 <br>
