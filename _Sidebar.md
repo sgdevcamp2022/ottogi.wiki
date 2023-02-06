@@ -56,5 +56,19 @@
       <ul>
   </details>
 
+  <details>
+    <summary>
+      2월 2주차 🚀
+    </summary>
+      <ul>
+            <li><a href="https://github.com/sgdevcamp2022/ottogi/wiki/TIL---2월-6일">2월 6일 </li> 
+            <li><a href="https://github.com/sgdevcamp2022/ottogi/wiki/TIL---2월-7일">2월 7일</li>
+            <li><a href="https://github.com/sgdevcamp2022/ottogi/wiki/TIL---2월-8일">2월 8일</li>
+            <li><a href="https://github.com/sgdevcamp2022/ottogi/wiki/TIL---2월-9일">2월 9일</li>
+            <li><a href="https://github.com/sgdevcamp2022/ottogi/wiki/TIL---2월-10일">2월 10일</li>
+            <li><a href="https://github.com/sgdevcamp2022/ottogi/wiki/TIL---2월-2주차-피드백">FeedBack</li>
+      <ul>
+  </details>
+
 
 <h1> Study </h1>
