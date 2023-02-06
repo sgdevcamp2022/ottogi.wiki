@@ -1,13 +1,16 @@
 # 김수찬 🤟
 
 ### Facts
-- somthing..
+- app.use 에서 app.get 및 app.post 로 변환 시작
 ### Feeling
-- somthing..
+- 밤샘 2일차... 죽을맛ㅎ
 ### Finding
-- somthing..
+- app.use를 사용할 경우 app.get 과 app.post 가 동시적으로 진행되어 안정성이 많이 떨어진다.
+- 추가적으로 static을 이용해서 작업을 하기 때문에 정적파일을 활용하여 찍어내는 것이 동적 웹페이지와의 차이이다.
+- on off 및 정보 전송만을 하기 때문에 찍어내도 상관없지 않겠냐만은... 일단 분할하는 작업 진행을 하고 있다.  
 ### Future (Optional)
-
+- 목요일 까지 meida 정보가 전송이 제대로 되지 않는 문제 해결해두기
+- api 변경 마무리
 
 <br>
 <br>
