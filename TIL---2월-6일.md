@@ -43,6 +43,8 @@
 
 ### Facts
 - aws로 discovery 서버 배포해보았다.
+![Untitled](https://user-images.githubusercontent.com/75191916/216901392-9fcd0809-2ceb-448d-8ca7-fde9ddbf88ce.png)
+
 ### Feeling
 - 튜토리얼 따라가면서 aws에 어떻게든 배포했는데.. 뭐가 뭔지 하나도 모르겠다 아직 ㅋㅋ.. 
 ### Finding
