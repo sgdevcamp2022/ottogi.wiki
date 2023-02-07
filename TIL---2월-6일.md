@@ -32,12 +32,13 @@
 # 박규현 🤑
 
 ### Facts
-- somthing..
+- promise 에러 해결, 데이터 json형태로 전송
 ### Feeling
-- somthing..
+- 프론트에 대해서도 생각을 하고 response를 만들어야 할 듯
 ### Finding
-- somthing..
+- 
 ### Future (Optional)
+- 상태관리 서버에 대한 내용도 슬슬 시작 해야함..
 
 <br>
 <br>
