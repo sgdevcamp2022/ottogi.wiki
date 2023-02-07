@@ -92,7 +92,7 @@
 - 현재 활동 중 사이드 구현하기(아직은 해당 화면만 띄움)
     - 반응형 구현 (1200px 이상일 경우만 띄움)
     
-    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/625c060b-d1e4-4fc9-8f86-5175cfc534de/Untitled.png)
+    ![](notion://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F625c060b-d1e4-4fc9-8f86-5175cfc534de%2FUntitled.png?id=64363a95-8b87-4c5e-85d5-4bf211bcb421&table=block&spaceId=6513c993-9797-4b21-9114-c018eb52cc66&width=1830&userId=26ecac2d-928c-422a-9953-4d7092bfe1b2&cache=v2)
     
 - 다이렉트 메시지 생성 모달
     - 검색 후 친구가 있는 경우
@@ -137,7 +137,7 @@
     [GET] /system-orders
     ```
     
-    - [[참고 자료](https://covenant.tistory.com/241)](https://covenant.tistory.com/241)
+    - [참고 자료](https://covenant.tistory.com/241)](https://covenant.tistory.com/241)
 
 ### Future
 
