@@ -117,7 +117,7 @@
 ![5](https://user-images.githubusercontent.com/60952506/217125182-046ab37d-d228-4a9a-98df-c867c7c1c20c.png)
 
     
-    - 메시지 보내기, 기타 부분에서는 왜 안뜨는지 모르겠음. 화욜날 코어 스터디 때 물어보기
+- 메시지 보내기, 기타 부분에서는 왜 안뜨는지 모르겠음. 화욜날 코어 스터디 때 물어보기
         
 ![6](https://user-images.githubusercontent.com/60952506/217125197-9b05dcaf-4554-4749-9eb9-d14a8d31aed9.png)
 
