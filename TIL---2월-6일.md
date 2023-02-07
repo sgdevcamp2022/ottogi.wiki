@@ -61,13 +61,84 @@
 <br>
 <br>
 
-# 허다은 🐣
+# 허다은 🐣
 
 ### Facts
-- somthing..
-### Feeling
-- somthing..
-### Finding
-- somthing..
-### Future (Optional)
 
+- 라우팅 재설정
+    - 이전
+        
+        ```jsx
+        /
+        /:userId
+        /login
+        /register
+        /*
+        ```
+        
+    - 이후
+        
+        ```jsx
+        /@me
+        /@me/:userId
+        /:serverId
+        /:serverId/:chatroomId
+        /login
+        /register
+        /*
+        ```
+        
+- useMainStore에서 mainTab, setMainTab 제거하고, useNavigate로 모두 변경하기
+- 현재 활동 중 사이드 구현하기(아직은 해당 화면만 띄움)
+    - 반응형 구현 (1200px 이상일 경우만 띄움)
+    
+    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/625c060b-d1e4-4fc9-8f86-5175cfc534de/Untitled.png)
+    
+- 다이렉트 메시지 생성 모달
+    - 검색 후 친구가 있는 경우
+        
+        ![스크린샷 2023-02-06 오후 5.53.08.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/57cbba42-5bc6-4029-9554-a78c35fd3953/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2023-02-06_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_5.53.08.png)
+        
+    - 검색 후 친구가 없는 경우
+        
+        ![스크린샷 2023-02-06 오후 5.53.19.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c3427a97-fbe0-4b9f-beee-5208e991d882/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2023-02-06_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_5.53.19.png)
+        
+- 기타(moreIcon) 눌렀을 때 모달 생성
+    
+    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/2d84e29c-e541-4b57-88bc-7f70d010fa6d/Untitled.png)
+    
+- 메인 페이지 곳곳에 hover시 bubble speech 배치하기
+    
+    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/52dccda0-d016-4949-88d6-3b21a71071aa/Untitled.png)
+    
+    - 메시지 보내기, 기타 부분에서는 왜 안뜨는지 모르겠음. 화욜날 코어 스터디 때 물어보기
+        
+        ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/03e03074-11e2-40f2-b1f3-f2ebfdf32abb/Untitled.png)
+        
+
+### Feeling
+
+- 또 다시 멘탈이 무너지는 중.. 멘탈 관리 잘하자. 긍정적인 생각 갖고 하나씩 잘 해쳐나가보자. 다 할 수 있다.
+
+### Finding
+
+- URL은 케밥케이스를 사용한다.
+    
+    **Bad:**
+    
+    ```
+    [GET] /systemOrders
+    [GET] /system_orders
+    ```
+    
+    **Good:**
+    
+    ```
+    [GET] /system-orders
+    ```
+    
+    - [[참고 자료](https://covenant.tistory.com/241)](https://covenant.tistory.com/241)
+
+### Future
+
+- 목요일까지 메인 페이지, 서버 페이지 작업 끝내기
