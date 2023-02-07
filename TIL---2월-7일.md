@@ -45,15 +45,17 @@
 ### Facts
 - 현재 제작한 서버들, db aws에 모두 배포 완료~!
 ![image](https://user-images.githubusercontent.com/75191916/217310662-d28d92b1-4f91-4948-8a4d-d39d6073eacd.png)
+![image](https://user-images.githubusercontent.com/75191916/217313431-5d30ca99-2354-4dde-b6aa-baf6cc176c95.png)
 ![Untitled](https://user-images.githubusercontent.com/75191916/217310437-2ada0d43-147b-4af3-88fb-6de1730e89e5.png)
 
 ### Feeling
 - rds때문에 개고생했는데.. 다은님이 만들어주신 rds 덕분에 편히 해결했다 ㅠㅠ 
   - 내꺼는 왜 안되는지 아직도 의문, 언젠가 세팅 초기화 해보고 시도해봐야겠다.
+- 어찌되었던 이제 어디서든 서비스에 접근할 수 있다! 묵은 체중이 내려가는 느낌이다 ☺☺
 ### Finding
 - ec2 내에서 redis 설치하는법 
   - https://wookgu.tistory.com/26
-- yml 파일에 ''' ''' 스타일의 주석을 하니 윈도우에서는 먹혔는데.. ec2내에서는 오류가 났다. 참고하고 주석은 # 키워드 사용하자.
+- yml 파일에 ''' ''' 스타일의 주석을 하니 윈도우에서는 먹혔는데.. ec2내에서는 빌드중 오류가 났다. 참고하고 주석은 # 키워드 사용하자.
 ### Future (Optional)
 - ERD 정리좀하자! 시그널링 서버와 채팅서버 연결할 수 있게 구성도 생각.. 
 
