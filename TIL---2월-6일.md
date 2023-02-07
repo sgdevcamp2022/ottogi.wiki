@@ -92,28 +92,36 @@
 - 현재 활동 중 사이드 구현하기(아직은 해당 화면만 띄움)
     - 반응형 구현 (1200px 이상일 경우만 띄움)
     
-    ![](notion://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F625c060b-d1e4-4fc9-8f86-5175cfc534de%2FUntitled.png?id=64363a95-8b87-4c5e-85d5-4bf211bcb421&table=block&spaceId=6513c993-9797-4b21-9114-c018eb52cc66&width=1830&userId=26ecac2d-928c-422a-9953-4d7092bfe1b2&cache=v2)
-    
+![1](https://user-images.githubusercontent.com/60952506/217125110-14ace402-bd02-4f01-9744-9a852c57f603.png)
+
+  
 - 다이렉트 메시지 생성 모달
     - 검색 후 친구가 있는 경우
         
-        ![스크린샷 2023-02-06 오후 5.53.08.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/57cbba42-5bc6-4029-9554-a78c35fd3953/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2023-02-06_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_5.53.08.png)
+      
+<img width="748" alt="2" src="https://user-images.githubusercontent.com/60952506/217125126-223027a8-6c70-4d30-a570-ba8b30835d00.png">
+
         
     - 검색 후 친구가 없는 경우
-        
-        ![스크린샷 2023-02-06 오후 5.53.19.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c3427a97-fbe0-4b9f-beee-5208e991d882/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2023-02-06_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_5.53.19.png)
+    
+<img width="747" alt="3" src="https://user-images.githubusercontent.com/60952506/217125147-a864f5bf-3f12-4b97-9645-fe822d646dcb.png">
+
         
 - 기타(moreIcon) 눌렀을 때 모달 생성
     
-    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/2d84e29c-e541-4b57-88bc-7f70d010fa6d/Untitled.png)
+![4](https://user-images.githubusercontent.com/60952506/217125172-660c5216-f259-40d3-802a-d73afd0a14fd.png)
+
     
 - 메인 페이지 곳곳에 hover시 bubble speech 배치하기
     
-    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/52dccda0-d016-4949-88d6-3b21a71071aa/Untitled.png)
+![5](https://user-images.githubusercontent.com/60952506/217125182-046ab37d-d228-4a9a-98df-c867c7c1c20c.png)
+
     
     - 메시지 보내기, 기타 부분에서는 왜 안뜨는지 모르겠음. 화욜날 코어 스터디 때 물어보기
         
-        ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/03e03074-11e2-40f2-b1f3-f2ebfdf32abb/Untitled.png)
+![6](https://user-images.githubusercontent.com/60952506/217125197-9b05dcaf-4554-4749-9eb9-d14a8d31aed9.png)
+
+    
         
 
 ### Feeling
