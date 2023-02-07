@@ -60,10 +60,7 @@
 - 22:00~00:00 코어 스터디
 - 메인 페이지 구현 (메인 페이지에 요소들은 어느 정도 다 구현이 된 듯 하다..)
     - 디엠에서 통화 기록 보여주기 메시지 생성
-    
-![Untitled](https://user-images.githubusercontent.com/60952506/217281439-81df9ac6-e54e-4e02-9c2d-8f4de32676e7.png)
-
-   
+      ![Untitled](https://user-images.githubusercontent.com/60952506/217281439-81df9ac6-e54e-4e02-9c2d-8f4de32676e7.png)
     - styled.d.ts 생성하기
     - 스크롤 설정 (메인 친구 목록, 탭바 친구 목록, 메시지 부분)
 
