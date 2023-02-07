@@ -2,11 +2,13 @@
 # 김수찬 🤟
 
 ### Facts
-- somthing..
+- 하던거 엎고 새로짜야함
+- 모각코 때 회의 진행
 ### Feeling
-- somthing..
+- 일단 뭐 하던거 열심히 해야하지 않을까요?
+- 
 ### Finding
-- somthing..
+- 
 ### Future (Optional)
 
 
