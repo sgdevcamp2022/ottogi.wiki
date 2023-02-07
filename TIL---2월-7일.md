@@ -63,6 +63,12 @@
       ![Untitled](https://user-images.githubusercontent.com/60952506/217281439-81df9ac6-e54e-4e02-9c2d-8f4de32676e7.png)
     - styled.d.ts 생성하기
     - 스크롤 설정 (메인 친구 목록, 탭바 친구 목록, 메시지 부분)
+    - 메시지 위 호버 버튼 위치 문제 해결
+      - before
+![image](https://user-images.githubusercontent.com/60952506/217287232-22944e09-4985-4f2f-90d7-79d887b2b949.png)
+      - after
+![image](https://user-images.githubusercontent.com/60952506/217287288-1b5340f2-fb5f-46b0-b2b6-79e63ed023cb.png)
+
 
 ### Feeling
 
