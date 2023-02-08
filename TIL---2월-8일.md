@@ -44,7 +44,8 @@
 
 ### Facts
 - aws 탄력적 ip 주소 설정
-- 채팅서버 db 설정
+- erd 수정
+- 채팅서버 redis 세팅
 ### Feeling
 - something
 ### Finding
