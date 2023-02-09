@@ -103,13 +103,32 @@
 <br>
 <br>
 
-# 허다은 🐣
+# 허다은 🐣
 
 ### Facts
-- somthing..
-### Feeling
-- somthing..
-### Finding
-- somthing..
-### Future (Optional)
 
+- 모달 컴포넌트 생성 (DarkModal) - 이전에 생성했던 모달도 DarkModal 응용하여 리팩토링
+- 서버 모달 구현
+    ![image](https://user-images.githubusercontent.com/60952506/217954176-e9e29505-aef6-4b29-a0b7-e295865a27a7.png)
+- 채널 알림 모달 구현 중![image](https://user-images.githubusercontent.com/60952506/217954221-1e513103-ffbd-4a7a-9387-0aa928fffbe3.png)
+    - 🚨problem🚨 근데 해당 모달이 글자 아래로 내려간다.
+    ![image](https://user-images.githubusercontent.com/60952506/217954234-c6c31bea-fe13-4fd0-82d6-b85391fec267.png)
+    z-index를 높여주어도 변화가 없다. 원인을 좀 더 분석해보고 해결해야한다.
+    
+
+### Feeling
+
+- 국비 교육 최종 프로젝트 초기 구간이라 하루에 쏟는 회의 시간이 많아서 해당 프로젝트에 시간을 많이 쏟지 못하고 있다. 시간이 너무 부족하다.
+- 구현을 얼른 하고 최적화에도 시간을 쏟고 싶다.
+
+### Finding
+
+한 요소가 나머지 부분을 모두 차지하도록 너비를 설정하는데 원하는대로 잘 되지 않았다. 
+
+처음에는 위의 모든 부모 요소들에 `display:flex` 와 `flex: 1` 을 주고 요소에 `flex: 1`을 주었는데, 모든 부모에 속성값을 주어야한다는 점이 마음에 들지 않았다.
+
+그리고 두 번째로 시도한 것이 `width: 100%`를 주는 것이었는데 이렇게 하니 내가 원하는 부분보다 더 많은 부분을 차지했다. 생각해보니 부모의 너비와 동일한 너비를 차지하니 당연할 수 밖에 없었다. 
+
+마지막으로 `calc(100vh - nrem)`을 사용하니 해결할 수 있었다. 나머지 값을 준다고 생각하지 않고 그냥 내가 원하는 부분만큼 차지하도록 너비를 설정했다. 더 좋은 방법이 있는지는 더 찾아봐야할 것 같다.
+
+### Future
