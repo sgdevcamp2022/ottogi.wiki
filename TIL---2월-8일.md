@@ -2,11 +2,13 @@
 # 김수찬 🤟
 
 ### Facts
-- somthing..
+- 하던거 잠시 접어두고, mediasoup-samples 및 mediasoup-demo 뜯어보는 중이다
 ### Feeling
-- somthing..
+- 중꺾마...🫠
+-  바쁘긴 해도, 돌아가는 것이 맞는 것 같다. 급하게 해서 남은 시간을 엎은 것 보단?
 ### Finding
-- somthing..
+- Mediastream의 연결성 확인을 위해 애초부터 백과 같이 했었어야 한 것 같다. 
+- 
 ### Future (Optional)
 
 
@@ -16,14 +18,12 @@
 # 김현우 😀
 
 ### Facts
-- 가족 일정으로 코드 짜는데 시간을 많이 못씀...
-- 세부적인 props들 추가 해주는 작업 진행
+- somthing..
 ### Feeling
-- 다른 일정 조율을 미리미리 해야 되는데 갑작스러운 일정들... 아나
+- somthing..
 ### Finding
-- modal을 공통적으로 사용해야 할거 같은데 흠... 전체적으로 같은 모달을 적용하는데 어려움이 있는 것같음.
+- somthing..
 ### Future (Optional)
-- 목요일에 최대한 많이 해서 80프로 이상 해서 백과 연결까지 볼 수 있도록 작업해보기
 
 
 <br>
@@ -103,32 +103,13 @@
 <br>
 <br>
 
-# 허다은 🐣
+# 허다은 🐣
 
 ### Facts
-
-- 모달 컴포넌트 생성 (DarkModal) - 이전에 생성했던 모달도 DarkModal 응용하여 리팩토링
-- 서버 모달 구현
- ![image](https://user-images.githubusercontent.com/60952506/217720388-8bd91b5e-21e5-4f89-9d50-3fe5e5b5dae0.png)
-- 채널 알림 모달 구현 중
-    ![image](https://user-images.githubusercontent.com/60952506/217720414-cb908e22-d7f7-4a83-b774-47da6b6c64b1.png)
-    - 🚨problem🚨 근데 해당 모달이 글자 아래로 내려간다.
-    ![image](https://user-images.githubusercontent.com/60952506/217720422-f0f4f94a-0a9b-43c4-a607-d414e960a369.png)
-    z-index를 높여주어도 변화가 없다. 원인을 좀 더 분석해보고 해결해야한다.
-    
-
+- somthing..
 ### Feeling
-
-- 국비 교육 최종 프로젝트 초기 구간이라 하루에 쏟는 회의 시간이 많아서 해당 프로젝트에 시간을 많이 쏟지 못하고 있다. 시간이 너무 부족하다.
-- 얼른 하고 최적화에도 시간을 쏟고 싶다.
-
+- somthing..
 ### Finding
-한 요소가 나머지 부분을 모두 차지하도록 너비를 설정하는데 원하는대로 잘 되지 않았다. 
-
-처음에는 위의 모든 부모 요소들에 `display:flex` 와 `flex: 1` 을 주고 요소에 `flex: 1`을 주었는데, 모든 부모에 속성값을 주어야한다는 점이 마음에 들지 않았다.
-
-그리고 두 번째로 시도한 것이 `width: 100%`를 주는 것이었는데 이렇게 하니 내가 원하는 부분보다 더 많은 부분을 차지했다. 생각해보니 부모의 너비와 동일한 너비를 차지하니 당연할 수 밖에 없었다. 
-
-마지막으로 `calc(100vh - nrem)`을 사용하니 해결할 수 있었다. 나머지 값을 준다고 생각하지 않고 그냥 내가 원하는 부분만큼 차지하도록 너비를 설정했다. 더 좋은 방법이 있는지는 더 찾아봐야할 것 같다.
+- somthing..
 ### Future (Optional)
 
