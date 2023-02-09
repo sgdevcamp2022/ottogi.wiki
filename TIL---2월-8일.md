@@ -109,7 +109,7 @@
 
 - 모달 컴포넌트 생성 (DarkModal) - 이전에 생성했던 모달도 DarkModal 응용하여 리팩토링
 - 서버 모달 구현
-    ![image](https://user-images.githubusercontent.com/60952506/217954176-e9e29505-aef6-4b29-a0b7-e295865a27a7.png)
+    ![image](https://user-images.githubusercontent.com/60952506/217954176-e9e29505-aef6-4b29-a0b7-e295865a27a7.png){: width="100"}
 - 채널 알림 모달 구현 중![image](https://user-images.githubusercontent.com/60952506/217954221-1e513103-ffbd-4a7a-9387-0aa928fffbe3.png)
     - 🚨problem🚨 근데 해당 모달이 글자 아래로 내려간다.
     ![image](https://user-images.githubusercontent.com/60952506/217954234-c6c31bea-fe13-4fd0-82d6-b85391fec267.png)
