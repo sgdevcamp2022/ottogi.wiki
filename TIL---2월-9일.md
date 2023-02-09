@@ -97,7 +97,6 @@
 - 어제 발생했던 모달이 다이렉트 메시지 문자 아래로 내려가는 문제를 해결했다. 문제는 바로 구조 문제였다.
 ![image](https://user-images.githubusercontent.com/60952506/217953758-9ee45b6a-a9d6-463e-bbfe-dfe5335d5e73.png)
 내용 전체를 감싸는 `TabServerHeaderContainer` 내에 z-index를 줘서 헤더 전체에 적용을 시켜줬어야 했는데, 하단 컴포넌트 `HeaderWrapper`내에서 z-index를 줘서 헤더에 적용이 안된 것이 원인이었다.
-
 그래서 두 컴포넌트의 속성을 `TabServerHeaderContainer`에 합치고, 하단의  `TabDivider`를 fragment로 함께 묶어줬다.
 
 ⇒ 이번 문제를 해결하면서 불필요한 컴포넌트가 없도록 구조를 잘 짜야겠다고 깨달았다. 또 지금 짠 코드의 구조가 생각보다 더 엉망이라는 걸 알게 되었고, 추후에 전체 코드를 하나씩 보면서 리팩토링을 해야할 필요성을 느꼈다. 
