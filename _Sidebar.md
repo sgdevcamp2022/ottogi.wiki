@@ -72,7 +72,7 @@
 
   <details>
     <summary>
-      2월 3주차 🔮
+      2월 3주차🔮
     </summary>
       <ul>
             <li><a href="https://github.com/sgdevcamp2022/ottogi/wiki/TIL---2월-13일">2월 13일 </li> 
