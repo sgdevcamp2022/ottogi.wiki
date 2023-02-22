@@ -33,11 +33,11 @@
 # 박규현 🤑
 
 ### Facts
-- somthing..
+- 전체적인 순서를 생각하며 커뮤니티 api 수정
 ### Feeling
-- somthing..
+- 연계성 관련해서 뭔가 쉬운 방법이 없을까..?
 ### Finding
-- somthing..
+- mvc로 분리를 하긴했지만, 아직 덜 익숙해서 의존도가 조금 높은 편인것 같다
 ### Future (Optional)
 
 <br>
