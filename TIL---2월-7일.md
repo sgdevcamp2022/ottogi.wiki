@@ -36,11 +36,14 @@
 # 박규현 🤑
 
 ### Facts
-- somthing..
+- 완성된 뼈대에서 수정
+- 클래스 구조로 api를 만들어서 mvc패턴에 조금 더 맞게 고치기
 ### Feeling
-- somthing..
+- 
 ### Finding
-- somthing..
+- models, controller 각각의 역할을 좀 더 세분화
+- models 는 주로 sql 쿼리문을 보내는 역할을 담당
+- controller는 쿼리문을 보내기 전에 로직을 담았음(서비스 계층을 따로 분리하는 것도 있지만, 일단은 컨트롤러와 모델로만 분리했음)
 ### Future (Optional)
 
 <br>
