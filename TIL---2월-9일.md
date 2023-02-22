@@ -36,11 +36,11 @@
 # 박규현 🤑
 
 ### Facts
-- somthing..
+- 커뮤니티 서버 올리기 전에 api 마무리 단계
 ### Feeling
-- somthing..
+- 
 ### Finding
-- somthing..
+- 
 ### Future (Optional)
 
 <br>
